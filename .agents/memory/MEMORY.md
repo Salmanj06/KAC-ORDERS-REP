@@ -1,0 +1,4 @@
+- [pdfkit esbuild externalize](pdfkit-esbuild.md) — pdfkit/fontkit uses @swc/helpers CJS and cannot be bundled by esbuild; must be in externals list.
+- [better-sqlite3 build approval](better-sqlite3-build.md) — needs `onlyBuiltDependencies` entry in pnpm-workspace.yaml to compile native addon.
+- [StyleSheet.create string values](stylesheet-create.md) — RN StyleSheet.create rejects plain string values (e.g. color strings as named props); use inline color references instead.
+- [expo-router auth routing](expo-router-auth.md) — Use useSegments + useRouter pattern (not conditional Stack returns) for auth redirects in expo-router.
